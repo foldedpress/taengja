@@ -1,0 +1,22 @@
+FONTLOG for 탱자명조 (Taengja)
+========================================
+
+짧은 획이 가시로 돋은 명조
+A Hangul serif face (myeongjo) grown like a thorn tree. Long strokes are branches and short strokes are the thorns on them. Made for running text as well as titles.
+
+Version 1.000, 2026-12-26
+License: SIL Open Font License 1.1 (OFL.txt)
+
+AI
+--
+글자를 그리는 스크립트와 글꼴 제작, 검사에 AI(Claude)를 썼다. 방향을 잡고 시안을 고르고 고칠 곳을 짚은 사람은 한하람이다.
+Claude was used for the drawing scripts, font production and checks. Han Haram set the direction and chose between versions.
+No image-generation AI was used.
+
+ChangeLog / 바뀐 내용
+---------------------
+2026-12-26 (Version 1.000)
+- 첫 공개. 한글 11,172자를 포함해 12,447자. Regular 하나.
+  First public release.
+- 1.000은 여러 차례 고친 뒤 처음 공개하는 판입니다. 맥의 크롬 브라우저와 인디자인에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다. 한자와 가나는 넣지 않았습니다.
+  1.000 is the first public release, after several rounds of revision. It has been checked in Chrome and InDesign on macOS, but not in print, Illustrator, Photoshop or on Windows. No hanja or kana.
